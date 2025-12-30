@@ -1,0 +1,7 @@
+streamlit
+ultralytics
+numpy
+pillow
+opencv-python-headless
+moviepy
+imageio[ffmpeg]
